@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TreeView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="890.0" prefWidth="1535.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project01.HelloController">
+   <children>
+      <Pane prefHeight="50.0" prefWidth="1535.0" style="-fx-background-color: #d48a00;" />
+      <AnchorPane fx:id="menuPane" disable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.0" prefHeight="890.0" prefWidth="1535.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Pane prefHeight="890.0" prefWidth="250.0" style="-fx-background-color: F29B00;" AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <ListView fx:id="diaryFoldersView" editable="true" layoutX="10.0" layoutY="60.0" prefHeight="400.0" prefWidth="230.0" />
+               </children></Pane>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="diaryPane" disable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.0" prefHeight="890.0" prefWidth="1535.0">
+         <children>
+            <Pane prefHeight="890.0" prefWidth="250.0" style="-fx-background-color: F29B00;" AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <TreeView fx:id="diaryTreeView" layoutX="10.0" layoutY="60.0" prefHeight="400.0" prefWidth="230.0" />
+               </children></Pane>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="notesPane" disable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.0" prefHeight="890.0" prefWidth="1535.0">
+         <children>
+            <Pane prefHeight="890.0" prefWidth="250.0" style="-fx-background-color: F29B00;" AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="0.0" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="calendarPane" disable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.0" prefHeight="890.0" prefWidth="1535.0">
+         <children>
+            <Pane prefHeight="890.0" prefWidth="250.0" style="-fx-background-color: F29B00;" AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="0.0" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="tasksPane" disable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.0" prefHeight="890.0" prefWidth="1535.0">
+         <children>
+            <Pane prefHeight="890.0" prefWidth="250.0" style="-fx-background-color: F29B00;" AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="0.0" />
+         </children>
+      </AnchorPane>
+      <Pane prefHeight="890.0" prefWidth="50.0" style="-fx-background-color: #ffa600;" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Button fx:id="diaryButton" layoutY="50.0" mnemonicParsing="false" onAction="#clickedButton" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #ffa600;" text="Diary" textFill="WHITE" />
+            <Button fx:id="notesButton" layoutY="100.0" mnemonicParsing="false" onAction="#clickedButton" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #ffa600;" text="Notes" textFill="WHITE" />
+            <Button fx:id="calendarButton" layoutY="150.0" mnemonicParsing="false" onAction="#clickedButton" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #ffa600;" text="Calendar" textFill="WHITE" />
+            <Button fx:id="tasksButton" layoutY="200.0" mnemonicParsing="false" onAction="#clickedButton" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #ffa600;" text="Tasks" textFill="WHITE" />
+            <Button fx:id="menuButton" mnemonicParsing="false" onAction="#clickedButton" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #ffa600;" text="Menu" textFill="WHITE" />
+         </children>
+      </Pane>
+      <Label fx:id="panelTextLabel" layoutX="60.0" layoutY="10.0" prefHeight="30.0" prefWidth="160.0" textFill="WHITE">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
